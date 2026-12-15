@@ -1,6 +1,6 @@
 === 1. PreToolUse and PostToolUse observe a Read ===
-  PreToolUse:  read tool_input keys [file_path]
-  PostToolUse: read tool_response present: true
+  PreToolUse:  Read tool_input keys [file_path]
+  PostToolUse: Read tool_response present: true
   reply: hooks observed this read
 
 === 2. systemMessage returns to the stream as a system_message event ===

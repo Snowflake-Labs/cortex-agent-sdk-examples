@@ -11,7 +11,7 @@ Found 3 relevant tools
   [thinking complete] (184 chars)
   [status] extracting_tool_calls: Choosing data sources to use
   [status] executing_tools: Getting additional context
-  [toolUse] name=stocks_analyst type=system_agentic_semantic_context id=toolu_bdrk_017DDJWK1vwucZEUx3jGafcN
+  [toolUse] name=stocks_analyst type=system_agentic_semantic_context id=toolu_example_1
     input={"pruning_question":"What are the top 3 stocks by latest closing price?"}
   [toolResultStatus] executing_tool: Running stocks_analyst (tool=system_agentic_semantic_context)
   [toolResult] status=success name=stocks_analyst (1 content item(s))
@@ -20,12 +20,12 @@ Found 3 relevant tools
   [status] planning: Planning the next steps
   [status] extracting_tool_calls: Choosing data sources to use
   [status] executing_tools: Getting additional context
-  [toolUse] name=system_execute_sql type=system_execute_sql id=toolu_bdrk_01GmgoDCk2KJLLW9ZwNR296C
+  [toolUse] name=system_execute_sql type=system_execute_sql id=toolu_example_2
     input={"semantic_model":"stocks_analyst","sql":"SELECT __sample_equity_view.symbol AS symbol, MAX(__sample_equity_view.date) AS latest_date, __sample_equity_view.close AS close\nFROM __sample_equity_view\nQUALIFY ROW_NUMBER() OVER (PARTITION BY __sample_equity_view.symbol ORDER BY __sample_equity_view.date DESC) = 1\nGROUP BY __sample_equity_view.symbol, __sample_equity_view.close\nORDER BY close DESC NULLS LAST\nLIMIT 3"}
   [toolResultStatus] executing_tool: Running system_execute_sql (tool=system_execute_sql)
   [toolResultStatus] Validating SQL: Postprocessing and validating SQL (tool=system_execute_sql)
   [toolResultStatus] Executing SQL: Executing SQL (tool=system_execute_sql)
-  [toolResultStatus] Executing SQL: Query ID: 01c6f27d-0020-1fcd-0000-08092ecea932 (tool=system_execute_sql)
+  [toolResultStatus] Executing SQL: Query ID: 00000000-0000-4000-8000-000000000001 (tool=system_execute_sql)
   [toolResultStatus] FAILED_WITH_ERROR: Executing SQL (tool=system_execute_sql)
   [toolResult] status=error name=system_execute_sql (1 content item(s))
   [status] reasoning_agent_stop: Reviewing the results
@@ -33,12 +33,12 @@ Found 3 relevant tools
   [status] planning: Planning the next steps
   [status] extracting_tool_calls: Choosing data sources to use
   [status] executing_tools: Getting additional context
-  [toolUse] name=system_execute_sql type=system_execute_sql id=toolu_bdrk_019oHeeArYaDtoBRCAJCG6Jt
+  [toolUse] name=system_execute_sql type=system_execute_sql id=toolu_example_3
     input={"semantic_model":"stocks_analyst","sql":"SELECT __sample_equity_view.symbol AS symbol, __sample_equity_view.date AS date, __sample_equity_view.close AS close\nFROM __sample_equity_view\nQUALIFY ROW_NUMBER() OVER (PARTITION BY __sample_equity_view.symbol ORDER BY __sample_equity_view.date DESC) = 1\nORDER BY close DESC NULLS LAST\nLIMIT 3"}
   [toolResultStatus] executing_tool: Running system_execute_sql (tool=system_execute_sql)
   [toolResultStatus] Validating SQL: Postprocessing and validating SQL (tool=system_execute_sql)
   [toolResultStatus] Executing SQL: Executing SQL (tool=system_execute_sql)
-  [toolResultStatus] Executing SQL: Query ID: 01c6f27d-0020-1fcd-0000-08092ecea936 (tool=system_execute_sql)
+  [toolResultStatus] Executing SQL: Query ID: 00000000-0000-4000-8000-000000000002 (tool=system_execute_sql)
   [toolResultStatus] SUCCESS: Executing SQL (tool=system_execute_sql)
   [toolResult] status=success name=system_execute_sql (1 content item(s))
   [status] reasoning_agent_stop: Reviewing the results
@@ -49,7 +49,7 @@ Top is GS (Goldman Sachs) at $323.57. Now search Wikipedia for Goldman Sachs.</p
   [thinking complete] (90 chars)
   [status] extracting_tool_calls: Choosing data sources to use
   [status] executing_tools: Getting additional context
-  [toolUse] name=wikipedia type=cortex_search id=toolu_bdrk_01SBPsJEpREp8UFzWDMweuVa
+  [toolUse] name=wikipedia type=cortex_search id=toolu_example_4
     input={"query":"Goldman Sachs"}
   [toolResultStatus] executing_tool: Running wikipedia (tool=cortex_search)
   [toolResultStatus] sending_search_results: Reviewing search results from wikipedia (tool=cortex_search)
@@ -61,7 +61,7 @@ The Wikipedia results returned are unrelated to Goldman Sachs — they're about 
   [thinking complete] (231 chars)
   [status] extracting_tool_calls: Choosing data sources to use
   [status] executing_tools: Getting additional context
-  [toolUse] name=wikipedia type=cortex_search id=toolu_bdrk_01N976aqoZpuro5mQiRojV4G
+  [toolUse] name=wikipedia type=cortex_search id=toolu_example_5
     input={"query":"Goldman Sachs American investment bank company"}
   [toolResultStatus] executing_tool: Running wikipedia (tool=cortex_search)
   [toolResultStatus] sending_search_results: Reviewing search results from wikipedia (tool=cortex_search)
@@ -75,7 +75,7 @@ Here are the top 3 stocks by latest closing price (as of 2023-09-29, the most re
 
 
   [text complete] (105 chars)
-  [table] tool_use_id=toolu_bdrk_019oHeeArYaDtoBRCAJCG6Jt query_id=01c6f27d-0020-1fcd-0000-08092ecea936
+  [table] tool_use_id=toolu_example_3 query_id=00000000-0000-4000-8000-000000000002
 
 
 The highest-priced stock is **Goldman Sachs (GS)** at $323.57.

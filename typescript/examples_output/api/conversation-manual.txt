@@ -1,15 +1,15 @@
-Created thread: 8834748044442
+Created thread: 1000000000001
 
 Turn 1:
-Snowflake Arctic is an enterprise-grade large language model (LLM) developed by Snowflake, released in April 2024. Here are the key things to know about it:
+Snowflake Arctic is a family of AI models developed by Snowflake. The best-known member is an open large language model built for enterprise use.
 
-**Design & Architecture**
-- Arctic uses a ...
+**Arctic LLM (released April 2024)**
+- **Architecture...
 
-Captured assistant message ID: 8834750865458
+Captured assistant message ID: 1000000000002
 
 Turn 2:
-Snowflake Arctic's key advantage over Llama 3 is its training efficiency—it achieved competitive enterprise-task performance (SQL generation, coding, instruction following) at a fraction of the training compute cost (roughly $2 million), thanks to its Dense-MoE hybrid architecture that activates only ~17B of its 480B parameters at a time.
+Arctic is released under the fully permissive Apache 2.0 license, while Llama 3's community license imposes usage restrictions, such as limits for very large-scale commercial deployments.
 
 Thread now has 4 messages
 Thread deleted (status: ok)

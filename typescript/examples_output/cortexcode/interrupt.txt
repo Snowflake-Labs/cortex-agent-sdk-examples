@@ -6,6 +6,6 @@
   assistant text: (none)
 
 === 2. The session survives the interrupt ===
-  reply: 
+  reply: STILL_ALIVE
   CLI process still live: true
   session closed

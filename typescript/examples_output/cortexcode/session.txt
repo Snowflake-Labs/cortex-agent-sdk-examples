@@ -1,5 +1,5 @@
 === 1. Create a session ===
-  cwd: /var/folders/cp/95g1bvxd4m32vkhl2nwxd9fm0000gn/T/cortexcode-session-QwDzW7
+  cwd: /tmp/cortexcode-session-XXXXXX
   CLI process live: true
   initialize keys: [commands]
   slash commands advertised: 0
@@ -13,7 +13,7 @@
   permissionMode: default
   apiKeySource:   snowflake
   cwd matches:    true
-  tools exposed:  54
+  tools exposed:  50
 
 === 4. Turn 2 answers from turn 1's context ===
   reply: PERIWINKLE

@@ -6,7 +6,7 @@
   tools:   [warehouse_code, widget_inventory_count]
 
 === 2. The agent calls the tool ===
-  tool_use names:            [mcp__example-inventory__widget_inventory_count]
+  tool_use names:            [tool_search, direct_tool_calling, mcp__example-inventory__widget_inventory_count]
   handler invocations in this process: 1
   reply: 41
 

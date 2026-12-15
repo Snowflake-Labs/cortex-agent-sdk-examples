@@ -1,12 +1,12 @@
 === AbortController (abort after 2s) ===
-#
+# Databases: The Invisible Foundation of the Digital World
+
+Every time someone checks a bank balance, books a flight, streams a song, or sc
 [Aborted: AbortError]
 
 
 === AgentRunStream.abort() (abort after 50 chars) ===
-# Databases: The Backbone of the Digital World
-
-A 
+Databases are among the most important yet least v
 
 === Per-request timeout (100ms — will likely fail) ===
 [Timeout error: AbortError — This operation was aborted]

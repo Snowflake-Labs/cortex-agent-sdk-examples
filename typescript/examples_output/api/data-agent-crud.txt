@@ -36,16 +36,16 @@ I'll help with that. Let me load the analyst tool to query the stock data.The lo
   drained 47 events, kinds=[response, response.server_tool_blocks, response.status, response.suggested_queries, response.text, response.text.delta, response.thinking, response.thinking.delta, response.tool_result, response.tool_result.status, response.tool_use]
 
 === Background pinned-version run (runVersion, background:true → AsyncRun) ===
-  kickoff: status=in_progress run_id=8834748044450-8834750862914
+  kickoff: status=in_progress run_id=1000000000001-1000000000002
   view.role:            assistant
   view.text (first 200): AAPL's most recent closing price in the data was $171.21 on 2023-09-29.
   view.content.length:  7
   view.texts.length:    1
   view.toolUses.length: 2
   view.toolResults.len: 2
-  view.metadata.run_id: 8834748044450-8834750862914
+  view.metadata.run_id: 1000000000001-1000000000002
   view.events?.length:  39
-  deleted bg thread 8834748044450
+  deleted bg thread 1000000000001
 
 === Delete agent ===
 deleted MY_DATABASE.PUBLIC.SDK_EXAMPLE_AGENT_67762 (status: SDK_EXAMPLE_AGENT_67762 successfully dropped.)
