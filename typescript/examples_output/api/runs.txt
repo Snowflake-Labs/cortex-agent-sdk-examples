@@ -1,8 +1,8 @@
 Created data agent SDK_RUNS_EXAMPLE_81906
-Created thread 8834748044626
-Kicked off background run 8834748044626-8834750865626 (status: in_progress)
+Created thread 1000000000001
+Kicked off background run 1000000000001-1000000000002 (status: in_progress)
 
-Kickoff request id: 7bde9e5c-2043-455e-8977-10a60475245f
+Kickoff request id: 00000000-0000-4000-8000-000000000001
 === 0. AsyncRun.await() → AgentResponseView ===
   run.await() used with no options
   view.role:            assistant
@@ -11,7 +11,7 @@ Kickoff request id: 7bde9e5c-2043-455e-8977-10a60475245f
   view.texts.length:    1
   view.toolUses.length: 0
   view.toolResults.len: 0
-  view.metadata.run_id: 8834748044626-8834750865626
+  view.metadata.run_id: 1000000000001-1000000000002
   view.events?.length:  25
   replayed with awaitOptions: role=assistant, content.length=2
 
@@ -27,8 +27,8 @@ Kickoff request id: 7bde9e5c-2043-455e-8977-10a60475245f
   starting_after=12: got 12 events (vs 25 from the start)
 
 === 4. runs.cancel (background run) ===
-  kicked off background run: status=in_progress run_id=8834748044626-8834750865630
-  cancel returned: assistant_message_id=8834750865634
+  kicked off background run: status=in_progress run_id=1000000000001-1000000000003
+  cancel returned: assistant_message_id=1000000000004
   post-cancel replay: 0 chars streamed
 
-Deleted thread 8834748044626 (ok) + agent SDK_RUNS_EXAMPLE_81906
+Deleted thread 1000000000001 (ok) + agent SDK_RUNS_EXAMPLE_81906

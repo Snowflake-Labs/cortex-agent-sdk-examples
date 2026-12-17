@@ -236,7 +236,7 @@ Expected output captures live under `typescript/examples_output/` and `python/ex
 ## Troubleshooting
 
 If an example cannot import `@snowflake/cortex-agent-sdk/api`, verify that your
-installed TypeScript SDK is version `0.0.3` or later.
+installed TypeScript SDK is version `1.0.0` or later.
 
 If an example fails with authentication errors, verify that:
 

@@ -8,8 +8,8 @@
     "format:check": "prettier --check \"typescript/examples/**/*.ts\" \"typescript/examples/**/*.tsx\""
   },
   "dependencies": {
-    "@snowflake/cortex-agent-sdk": "^0.0.3",
-    "snowflake-sdk": "3.4.0",
+    "@snowflake/cortex-agent-sdk": "^1.0.0",
+    "snowflake-sdk": "3.4.1",
     "zod": "^4.0.0"
   },
   "devDependencies": {

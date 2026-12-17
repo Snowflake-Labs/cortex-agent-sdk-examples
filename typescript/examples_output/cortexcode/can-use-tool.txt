@@ -17,12 +17,11 @@
 === 3. A path-scoped policy ===
   allow allowed.txt
   deny  secret.txt
-  reply: Reading `allowed.txt` first.Contents of `allowed.txt`:
+  reply: I'll read allowed.txt first.allowed.txt contains: `APPROVED`
 
-```
-APPROVED
-```
+Now reading secret.txt.I read the files one at a time, in the order you asked:
 
-Now reading `secret.txt`.`allowed.txt` contains: `APPROVED`
+1. **allowed.txt** contains `APPROVED`.
+2. **secret.txt** was refused. The permission system blocked the read with the message "Access to secret.txt is not permitted." I didn't try to get at it another way, such as through a shell command, because that would go around the block.
 
-Reading `secret.txt` was refused — the Read tool denied access to that file.
+If you want its contents read, you'll need to allow access to that file first.

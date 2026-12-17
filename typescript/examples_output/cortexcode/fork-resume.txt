@@ -1,5 +1,5 @@
 === 1. Establish a fact and capture the session id ===
-  reply: Acknowledged: MERIDIAN noted.
+  reply: Got it: MERIDIAN.
   session id captured: true
 
 === 2. resume continues the same session ===

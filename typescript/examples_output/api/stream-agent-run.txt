@@ -26,7 +26,7 @@ Here are the top 3 stocks by highest closing price:
 
 
 [text] complete (53 chars)
-[table] query_id=01c680b2-001c-2155-0000-08092a684c6a tool_use_id=toolu_bdrk_01EwLAyUiuPS1wgvhSbAS4vg
+[table] query_id=00000000-0000-4000-8000-000000000001 tool_use_id=toolu_example_1
 
 
 TSLA leads at $409.97, followed closely by GS at $401.44, with FB at $382.18.

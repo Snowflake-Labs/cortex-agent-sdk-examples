@@ -4,7 +4,7 @@
   structured_output set: true
   typeof answer:         number
   answer:                51
-  explanation:           17 multiplied by 3 equals 51.
+  explanation:           17 times 3 is 51, because 17 + 17 + 17 = 51.
 
 === 2. A nested schema, filled from a real file ===
   schema: {"type":"object","properties":{"package":{"type":"object","properties":{"name":{"type":"string"},"version":{"type":"string"}},"required":["name","version"]},"top_level_keys":{"type":"array","items":{"type":"string"}}},"required":["package","top_level_keys"],"additionalProperties":false}

@@ -1,17 +1,17 @@
-{"level":"INFO","message":"[11:58:27.680 AM]: Connection configuration file is read from path: /Users/example_user/.snowflake/connections.toml. Checksum: <checksum>"}
-{"level":"INFO","message":"[11:58:27.694 AM]: Creating new connection object"}
-{"level":"INFO","message":"[11:58:27.697 AM]: Creating Connection[id: <connection-id>] with host: snowflake_account.snowflakecomputing.com, account: snowflake_account, accessUrl: https://snowflake_account.snowflakecomputing.com, user: EXAMPLE_USER, role: EXAMPLE_ROLE, database: undefined, schema: undefined, warehouse: EXAMPLE_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: darwin, os version: 25.6.0"}
-{"level":"INFO","message":"[11:58:27.697 AM]: Connection[id: <connection-id>] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.0.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
-{"level":"INFO","message":"[11:58:27.697 AM]: Connection[id: <connection-id>] - connection object created successfully."}
-{"level":"INFO","message":"[11:58:27.697 AM]: Connection[id: <connection-id>] - async connecting. Associated Snowflake domain: GLOBAL"}
-{"level":"INFO","message":"[11:58:27.697 AM]: Trying to initialize Easy Logging"}
-{"level":"INFO","message":"[11:58:27.717 AM]: No client config detected."}
-{"level":"INFO","message":"[11:58:27.718 AM]: No config file path found. Client config will not be used."}
-{"level":"INFO","message":"[11:58:27.718 AM]: Easy Logging is disabled as no config has been found"}
-{"level":"INFO","message":"[11:58:27.718 AM]: Connection[id: <connection-id>] - authentication successful using: SNOWFLAKE"}
-{"level":"INFO","message":"[11:58:28.401 AM]: Connection[id: <connection-id>] - connection established successfully after 703.66 milliseconds"}
-conversation: 8834748137814
-first: CODING_AGENT_FIRST_OK (8 events; run 8834748137814-8834751636754)
+{"level":"INFO","message":"[9:57:18.645 AM]: Connection configuration file is read from path: /home/user/.snowflake/connections.toml. Checksum: b5b8692806ccd42270747acc2dea54e1"}
+{"level":"INFO","message":"[9:57:18.649 AM]: Creating new connection object"}
+{"level":"INFO","message":"[9:57:18.650 AM]: Creating Connection[id: 00000000-0000-4000-8000-000000000001] with host: myaccount.snowflakecomputing.com, account: myaccount, accessUrl: https://myaccount.snowflakecomputing.com, user: EXAMPLE_USER, role: , database: undefined, schema: undefined, warehouse: undefined, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: INSECURE, os: darwin, os version: 27.2.0"}
+{"level":"INFO","message":"[9:57:18.650 AM]: Connection[id: 00000000-0000-4000-8000-000000000001] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.4.1, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[9:57:18.650 AM]: Connection[id: 00000000-0000-4000-8000-000000000001] - connection object created successfully."}
+{"level":"INFO","message":"[9:57:18.651 AM]: Connection[id: 00000000-0000-4000-8000-000000000001] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[9:57:18.651 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[9:57:18.654 AM]: No client config detected."}
+{"level":"INFO","message":"[9:57:18.654 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[9:57:18.654 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[9:57:18.654 AM]: Connection[id: 00000000-0000-4000-8000-000000000001] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[9:57:19.199 AM]: Connection[id: 00000000-0000-4000-8000-000000000001] - connection established successfully after 548.08 milliseconds"}
+conversation: 1000000000001
+first: CODING_AGENT_FIRST_OK (8 events; run 1000000000001-1000000000002)
 attached: CODING_AGENT_ATTACH_OK
 branch: CODING_AGENT_BRANCH_OK
-replayed 7 events for run 8834748137814-8834751636754
+replayed 7 events for run 1000000000001-1000000000002
